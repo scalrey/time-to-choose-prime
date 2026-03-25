@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "services": "Services",
+    "transfers": "Transfers",
+    "tourism": "Tourism",
+    "safaris": "Safaris",
+    "resorts": "Resorts",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "badge": "Angola · Luanda · Premium Experiences",
+    "title1": "Experience Angola",
+    "title2": "with",
+    "title3": "class",
+    "title4": "and comfort.",
+    "subtitle": "Luxury transfers, private safaris, exclusive tours and selected resorts. The premium experience you deserve, in every detail.",
+    "cta_explore": "Explore Services",
+    "cta_transfers": "View Transfers →"
+  },
+  "highlights": {
+    "title": "Highlights",
+    "years_market": "Years in the Angolan market",
+    "professionals": "Specialized professionals",
+    "accredited": "Accredited operators",
+    "support": "Support and assistance"
+  },
+  "booking": {
+    "title": "Quick Booking",
+    "service": "Service",
+    "date": "Date",
+    "passengers": "Passengers",
+    "check": "Check Availability",
+    "tabs": {
+      "transfer": "Transfer",
+      "safari": "Safari & Tours",
+      "offroad": "Off Road",
+      "resort": "Resorts",
+      "corporate": "Corporate"
+    },
+    "options": {
+      "transfer": ["Airport → Hotel Transfer", "Hotel → Airport Transfer", "Executive Transfer"],
+      "safari": ["Private Safari Quiçama", "Luanda City Tour", "Custom Tour"],
+      "offroad": ["Off-Road Expedition", "Nature Camping", "4x4 Trail"],
+      "resort": ["Cabo Ledo", "Selected Destination", "On Request"],
+      "corporate": ["Executive Transport", "Institutional Mission", "Corporate Contract"]
+    },
+    "passenger_options": ["1 passenger", "2 passengers", "3–5 passengers", "Group (+5)"]
+  },
+  "services": {
+    "label": "What we offer",
+    "title": "Experiences that stay with you.",
+    "transfer": { "name": "Transfer", "desc": "Airport, hotel and residence with professional driver and luxury vehicles." },
+    "safari": { "name": "Safaris", "desc": "Private safaris in Quiçama National Park with specialized guides." },
+    "offroad": { "name": "Off Road", "desc": "Off-road expeditions, camping and nature experiences in Angola." },
+    "resort": { "name": "Resorts", "desc": "Cabo Ledo and selected destinations, booked with exclusivity and comfort." },
+    "corporate": { "name": "Corporate", "desc": "Dedicated solutions for companies, executives and institutional missions." },
+    "more": "Learn more →"
+  },
+  "featured": {
+    "label": "Featured Experiences",
+    "tag": "Most Requested",
+    "safari_title": "Private Safari Quiçama Park",
+    "safari_desc": "A unique experience in Angola's largest national park — with total privacy, guaranteed safety and the Angolan savanna at your feet.",
+    "safari_features": ["Accredited specialized guide", "Private transfer included", "Meals and accommodation available", "Groups and corporate missions accepted"],
+    "book_experience": "Book this Experience",
+    "transfer_title": "Luanda International Airport",
+    "transfer_desc": "Personalized reception, luxury vehicle and professional driver. Punctuality guaranteed.",
+    "resort_title": "Cabo Ledo & Selected Destinations",
+    "resort_desc": "Carefully chosen resorts for an excellent stay on the Angolan coast.",
+    "on_request": "On request",
+    "per_trip": "/ trip",
+    "per_night": "/ night"
+  },
+  "trust": {
+    "exp_intl": "Years international experience",
+    "exp_angola": "Years presence in Angola",
+    "accredited": "Accredited operators",
+    "support": "Support and assistance"
+  },
+  "partners": {
+    "title": "Trusted Partners"
+  },
+  "footer": {
+    "address": "Rua Kwame N'krumah 160 RC, Maianga, Luanda"
+  },
+  "booking_flow": {
+    "step1": "Service Selection",
+    "step2": "Details & Date",
+    "step3": "Confirmation",
+    "next": "Next",
+    "back": "Back",
+    "confirm": "Confirm Booking",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "pickup": "Pickup location",
+    "dropoff": "Drop-off location",
+    "notes": "Additional notes",
+    "success": "Booking submitted successfully!",
+    "success_desc": "We will contact you within 24 hours to confirm your booking.",
+    "ref": "Reference"
+  }
+}
