@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "services": "Serviços",
+    "transfers": "Transferes",
+    "tourism": "Turismo",
+    "safaris": "Safaris",
+    "resorts": "Resorts",
+    "contact": "Contacto",
+    "book": "Reservar"
+  },
+  "hero": {
+    "badge": "Angola · Luanda · Premium Experiences",
+    "title1": "Vive Angola",
+    "title2": "com",
+    "title3": "classe",
+    "title4": "e conforto.",
+    "subtitle": "Transferes de luxo, safaris privados, tours exclusivos e resorts seleccionados. A experiência premium que mereces, em cada detalhe.",
+    "cta_explore": "Explorar Serviços",
+    "cta_transfers": "Ver Transferes →"
+  },
+  "highlights": {
+    "title": "Destaques",
+    "years_market": "Anos no mercado angolano",
+    "professionals": "Profissionais especializados",
+    "accredited": "Operadores credenciados",
+    "support": "Suporte e assistência"
+  },
+  "booking": {
+    "title": "Reserva rápida",
+    "service": "Serviço",
+    "date": "Data",
+    "passengers": "Passageiros",
+    "check": "Verificar Disponibilidade",
+    "tabs": {
+      "transfer": "Transfer",
+      "safari": "Safari & Tours",
+      "offroad": "Off Road",
+      "resort": "Resorts",
+      "corporate": "Corporativo"
+    },
+    "options": {
+      "transfer": ["Transfer Aeroporto → Hotel", "Transfer Hotel → Aeroporto", "Transfer Executivo"],
+      "safari": ["Safari Privado Quiçama", "City Tour Luanda", "Tour Personalizado"],
+      "offroad": ["Expedição Off-Road", "Camping na Natureza", "Trilho 4x4"],
+      "resort": ["Cabo Ledo", "Destino Seleccionado", "Sob Consulta"],
+      "corporate": ["Transporte Executivo", "Missão Institucional", "Contrato Empresa"]
+    },
+    "passenger_options": ["1 passageiro", "2 passageiros", "3–5 passageiros", "Grupo (+5)"]
+  },
+  "services": {
+    "label": "O que oferecemos",
+    "title": "Experiências que ficam na memória.",
+    "transfer": { "name": "Transfer", "desc": "Aeroporto, hotel e residência com motorista profissional e viaturas de luxo." },
+    "safari": { "name": "Safaris", "desc": "Safaris privados no Parque Nacional da Quiçama com guias especializados." },
+    "offroad": { "name": "Off Road", "desc": "Expedições off-road, camping e experiências de natureza em Angola." },
+    "resort": { "name": "Resorts", "desc": "Cabo Ledo e destinos seleccionados, reservados com exclusividade e conforto." },
+    "corporate": { "name": "Corporativo", "desc": "Soluções dedicadas para empresas, executivos e missões institucionais." },
+    "more": "Saber mais →"
+  },
+  "featured": {
+    "label": "Experiências em destaque",
+    "tag": "Mais Pedido",
+    "safari_title": "Safari Privado Parque da Quiçama",
+    "safari_desc": "Uma experiência única no maior parque nacional de Angola — com total privacidade, segurança garantida e a savana angolana a seus pés.",
+    "safari_features": ["Guia especializado credenciado", "Transfer privado incluído", "Refeições e alojamento disponíveis", "Grupos e missões corporativas aceites"],
+    "book_experience": "Reservar esta Experiência",
+    "transfer_title": "Aeroporto Internacional de Luanda",
+    "transfer_desc": "Recepção personalizada, viatura de luxo e motorista profissional. Pontualidade garantida.",
+    "resort_title": "Cabo Ledo & Destinos Seleccionados",
+    "resort_desc": "Resorts cuidadosamente escolhidos para uma estadia de excelência no litoral angolano.",
+    "on_request": "Sob consulta",
+    "per_trip": "/ viagem",
+    "per_night": "/ noite"
+  },
+  "trust": {
+    "exp_intl": "Anos experiência internacional",
+    "exp_angola": "Anos presença em Angola",
+    "accredited": "Operadores credenciados",
+    "support": "Suporte e assistência"
+  },
+  "partners": {
+    "title": "Parceiros de confiança"
+  },
+  "footer": {
+    "address": "Rua Kwame N'krumah 160 RC, Maianga, Luanda"
+  },
+  "booking_flow": {
+    "step1": "Selecção de Serviço",
+    "step2": "Detalhes & Data",
+    "step3": "Confirmação",
+    "next": "Próximo",
+    "back": "Voltar",
+    "confirm": "Confirmar Reserva",
+    "name": "Nome completo",
+    "email": "Email",
+    "phone": "Telefone",
+    "pickup": "Local de recolha",
+    "dropoff": "Local de destino",
+    "notes": "Notas adicionais",
+    "success": "Reserva enviada com sucesso!",
+    "success_desc": "Entraremos em contacto dentro de 24 horas para confirmar a sua reserva.",
+    "ref": "Referência"
+  }
+}
