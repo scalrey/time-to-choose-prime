@@ -5,6 +5,12 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import BookingPage from "./pages/BookingPage.tsx";
+import ServicesPage from "./pages/ServicesPage.tsx";
+import TransfersPage from "./pages/TransfersPage.tsx";
+import TourismPage from "./pages/TourismPage.tsx";
+import SafarisPage from "./pages/SafarisPage.tsx";
+import ResortsPage from "./pages/ResortsPage.tsx";
+import ContactPage from "./pages/ContactPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -17,6 +23,12 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/services" element={<ServicesPage />} />
+          <Route path="/transfers" element={<TransfersPage />} />
+          <Route path="/tourism" element={<TourismPage />} />
+          <Route path="/safaris" element={<SafarisPage />} />
+          <Route path="/resorts" element={<ResortsPage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="/booking" element={<BookingPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

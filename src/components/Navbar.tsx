@@ -1,9 +1,21 @@
 import { useTranslation } from 'react-i18next';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { useAppStore } from '@/stores/useAppStore';
+
+const navItems = [
+  { key: 'services', path: '/services' },
+  { key: 'transfers', path: '/transfers' },
+  { key: 'tourism', path: '/tourism' },
+  { key: 'safaris', path: '/safaris' },
+  { key: 'resorts', path: '/resorts' },
+  { key: 'contact', path: '/contact' },
+];
 
 const Navbar = () => {
   const { t, i18n } = useTranslation();
   const { locale, setLocale } = useAppStore();
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const switchLang = (lang: 'pt' | 'en') => {
     setLocale(lang);
@@ -13,7 +25,7 @@ const Navbar = () => {
   return (
     <>
       <nav className="flex justify-between items-center px-11 py-[18px] bg-card border-b border-border/28">
-        <div>
+        <div className="cursor-pointer" onClick={() => navigate('/')}>
           <div className="font-serif text-xl font-semibold text-primary tracking-[3px] uppercase">
             Time to Choose
           </div>
@@ -22,14 +34,16 @@ const Navbar = () => {
           </div>
         </div>
         <div className="flex gap-7">
-          {['services', 'transfers', 'tourism', 'safaris', 'resorts', 'contact'].map((key) => (
-            <a
+          {navItems.map(({ key, path }) => (
+            <button
               key={key}
-              href={`#${key}`}
-              className="text-[10pt] font-bold tracking-[2px] uppercase text-foreground/80 hover:text-primary transition-colors no-underline"
+              onClick={() => navigate(path)}
+              className={`text-[10pt] font-bold tracking-[2px] uppercase transition-colors bg-transparent border-none cursor-pointer p-0 ${
+                location.pathname === path ? 'text-primary' : 'text-foreground/80 hover:text-primary'
+              }`}
             >
               {t(`nav.${key}`)}
-            </a>
+            </button>
           ))}
         </div>
         <div className="flex gap-2.5 items-center">
@@ -51,12 +65,12 @@ const Navbar = () => {
               EN
             </span>
           </div>
-          <a
-            href="/booking"
-            className="px-5 py-2 bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm no-underline"
+          <button
+            onClick={() => navigate('/booking')}
+            className="px-5 py-2 bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm"
           >
             {t('nav.book')}
-          </a>
+          </button>
         </div>
       </nav>
       <div className="gold-line" />
