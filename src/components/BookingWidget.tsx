@@ -35,16 +35,16 @@ const BookingWidget = () => {
   };
 
   return (
-    <section className="px-11 py-[52px] bg-card border-t border-b border-border/28">
+    <section className="px-5 md:px-11 py-8 md:py-[52px] bg-card border-t border-b border-border/28">
       <p className="text-[9px] font-bold tracking-label uppercase text-primary mb-3.5">
         {t('booking.title')}
       </p>
-      <div className="flex border-b border-border/28 mb-[26px]">
+      <div className="flex flex-wrap border-b border-border/28 mb-5 md:mb-[26px] gap-0">
         {tabs.map((tab) => (
           <button
             key={tab.key}
             onClick={() => { setActiveTab(tab.key); setSelectedService(0); }}
-            className={`px-[22px] py-2.5 text-[9px] font-bold tracking-[2px] uppercase cursor-pointer border-b-2 -mb-[0.5px] transition-all bg-transparent border-t-0 border-l-0 border-r-0 ${
+            className={`px-3 md:px-[22px] py-2 md:py-2.5 text-[8px] md:text-[9px] font-bold tracking-[2px] uppercase cursor-pointer border-b-2 -mb-[0.5px] transition-all bg-transparent border-t-0 border-l-0 border-r-0 ${
               activeTab === tab.key
                 ? 'text-primary border-b-primary'
                 : 'text-muted-foreground border-b-transparent'
@@ -54,7 +54,7 @@ const BookingWidget = () => {
           </button>
         ))}
       </div>
-      <div className="grid grid-cols-[1fr_1fr_1fr_auto] gap-3 items-end">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto] gap-3 items-end">
         <div className="flex flex-col gap-[5px]">
           <label className="text-[8px] font-bold tracking-[2px] uppercase text-muted-foreground">
             {t('booking.service')}
@@ -97,7 +97,7 @@ const BookingWidget = () => {
         </div>
         <button
           onClick={handleCheck}
-          className="h-[42px] px-[22px] whitespace-nowrap bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-wide-luxury uppercase cursor-pointer rounded-sm"
+          className="h-[42px] px-[22px] whitespace-nowrap bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-wide-luxury uppercase cursor-pointer rounded-sm sm:col-span-2 lg:col-span-1"
         >
           {t('booking.check')}
         </button>
