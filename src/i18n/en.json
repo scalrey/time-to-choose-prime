@@ -6,7 +6,8 @@
     "safaris": "Safaris",
     "resorts": "Resorts",
     "contact": "Contact",
-    "book": "Book Now"
+    "book": "Book Now",
+    "home": "Home"
   },
   "hero": {
     "badge": "Angola · Luanda · Premium Experiences",
@@ -100,5 +101,93 @@
     "success": "Booking submitted successfully!",
     "success_desc": "We will contact you within 24 hours to confirm your booking.",
     "ref": "Reference"
+  },
+  "page_services": {
+    "hero_title": "Premium Services",
+    "hero_subtitle": "To complement the residential and corporate experience, Time To Choose offers a range of services designed to provide greater convenience, mobility and personalized experiences in Angola.",
+    "transport_title": "Transportation & Mobility",
+    "transport_desc": "Airport, hotel and residence transfer services. Vehicles with professional chauffeur service. Dedicated transport solutions for companies, executives and institutional missions.",
+    "tourism_title": "Tourism & Experiences",
+    "tourism_desc": "Boating trips and sport fishing. Private safaris in Quiçama National Park. Personalized City Tours. Off-road, camping and nature experiences.",
+    "corporate_title": "Corporate Solutions",
+    "corporate_desc": "A strategic partner for companies and institutions requiring turnkey solutions, with high quality standards, cost control and integrated management.",
+    "corporate_benefits": ["Financial predictability (fixed costs)", "Reduced operational burden", "A single point of contact", "Uniform quality standards", "Legal and institutional compliance"],
+    "corporate_ideal": "Ideal for executives, expatriates, institutional missions and short and long-term corporate projects.",
+    "accredited_note": "All services are arranged with accredited operators, ensuring safety, comfort and quality in each experience.",
+    "cta": "Request a Quote"
+  },
+  "page_transfers": {
+    "hero_title": "Premium Transfers",
+    "hero_subtitle": "Transfer services with professional driver and luxury vehicles. Punctuality, comfort and safety on every journey.",
+    "airport_title": "Airport Transfer",
+    "airport_desc": "Personalized reception at Luanda International Airport with name board, luggage assistance and luxury vehicle waiting for you.",
+    "executive_title": "Executive Transfer",
+    "executive_desc": "Premium vehicles with professional driver for meetings, events and corporate travel in Luanda.",
+    "corporate_title": "Corporate Transport",
+    "corporate_desc": "Dedicated transport solutions for companies, executives and institutional missions with flexible contracts.",
+    "features": ["Uniformed professional driver", "Luxury vehicles and premium SUVs", "VIP airport reception", "24-hour availability", "On-board Wi-Fi", "Water and amenities included"],
+    "cta": "Book Transfer"
+  },
+  "page_tourism": {
+    "hero_title": "Tourism & Experiences",
+    "hero_subtitle": "Discover Angola through exclusive and personalized experiences, organized with accredited operators.",
+    "city_tour_title": "Luanda City Tour",
+    "city_tour_desc": "Explore Luanda's iconic landmarks with a specialized guide. São Miguel Fortress, the Marginal, Ilha de Luanda and much more.",
+    "boat_title": "Boat Trips & Fishing",
+    "boat_desc": "Boat trips around Luanda bay and sport fishing experiences along the Angolan coast.",
+    "offroad_title": "Off-Road Expeditions",
+    "offroad_desc": "Off-road adventures, nature camping and 4x4 trails through Angola's most impressive natural landscapes.",
+    "custom_title": "Custom Tours",
+    "custom_desc": "We create itineraries tailored to your preferences. From weekend getaways to multi-day expeditions.",
+    "accredited_note": "All services are arranged with accredited operators, ensuring safety, comfort and quality in each experience.",
+    "cta": "Plan Experience"
+  },
+  "page_safaris": {
+    "hero_title": "Private Safaris",
+    "hero_subtitle": "A unique experience in Angola's largest national park — with total privacy, guaranteed safety and the Angolan savanna at your feet.",
+    "quicama_title": "Quiçama National Park",
+    "quicama_desc": "Quiçama National Park is Angola's largest park and one of the most iconic in Africa. Located about 70 km from Luanda, it offers rich biodiversity with elephants, giraffes, sable antelopes and diverse bird species.",
+    "private_title": "Exclusive Private Safari",
+    "private_desc": "Private experience with accredited specialized guide, transfer included from Luanda, meals and accommodation available on request.",
+    "group_title": "Groups & Corporate Missions",
+    "group_desc": "We organize safaris for corporate groups, institutional missions and team building events in a unique natural setting.",
+    "features": ["Accredited specialized guide", "Private transfer from Luanda", "Meals and accommodation available", "Groups and corporate missions accepted", "Safety and comfort guaranteed", "Fully customizable experience"],
+    "cta": "Book Safari"
+  },
+  "page_resorts": {
+    "hero_title": "Resorts & Destinations",
+    "hero_subtitle": "Carefully chosen resorts for an excellent stay on the Angolan coast.",
+    "cabo_ledo_title": "Cabo Ledo",
+    "cabo_ledo_desc": "One of the most spectacular destinations on the Angolan coast. Paradise beaches, perfect waves for surfing and breathtaking landscapes just 120 km from Luanda.",
+    "selected_title": "Selected Destinations",
+    "selected_desc": "Beyond Cabo Ledo, we work with carefully selected destinations along the Angolan coast, ensuring quality and exclusivity in every stay.",
+    "on_request_title": "Bookings On Request",
+    "on_request_desc": "Each experience is unique. Contact us for a personalized quote based on your preferences for dates, duration and accommodation type.",
+    "features": ["Premium quality accommodation", "Transfers included from Luanda", "Leisure and adventure activities", "Meals and personalized service", "Ideal for couples, families and groups", "Flexible bookings on request"],
+    "cta": "Check Availability"
+  },
+  "page_contact": {
+    "hero_title": "Contact Us",
+    "hero_subtitle": "We are at your disposal to answer any questions and help you plan your premium experience in Angola.",
+    "info_title": "Contact Information",
+    "address_label": "Address",
+    "address": "Rua Kwame N'krumah 160 RC, Maianga, Luanda, Angola",
+    "phone_label": "Phone",
+    "phones": "(+244) 931 174 092 / 928 175 090",
+    "whatsapp_label": "WhatsApp",
+    "whatsapp": "(+244) 991 174 092",
+    "email_label": "Email",
+    "emails": "geral@timetochoose.co.ao | comercial@timetochoose.co.ao",
+    "website_label": "Website",
+    "website": "www.timetochoose.co.ao",
+    "form_title": "Send us a message",
+    "form_name": "Full name",
+    "form_email": "Email",
+    "form_phone": "Phone",
+    "form_subject": "Subject",
+    "form_message": "Message",
+    "form_submit": "Send Message",
+    "form_success": "Message sent successfully! We will reply soon.",
+    "subjects": ["General Information", "Transfers", "Safaris & Tours", "Resorts", "Corporate Solutions", "Other"]
   }
 }
