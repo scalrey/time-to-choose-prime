@@ -17,7 +17,6 @@ const ContactPage = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Future: POST to /api/v1/contact
     setSent(true);
   };
 
@@ -36,14 +35,14 @@ const ContactPage = () => {
     <PageLayout>
       <PageHero title={t('page_contact.hero_title')} subtitle={t('page_contact.hero_subtitle')} />
 
-      <section className="px-11 py-16 bg-background">
-        <div className="grid grid-cols-[1fr_1.3fr] gap-px bg-border/50">
+      <section className="px-5 md:px-11 py-12 md:py-16 bg-background">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] gap-px bg-border/50">
           {/* Contact Info */}
-          <div className="bg-card p-10">
+          <div className="bg-card p-6 md:p-10">
             <p className="text-[9px] font-bold tracking-label uppercase text-primary mb-6">
               {t('page_contact.info_title')}
             </p>
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-5 md:gap-6">
               {contactInfo.map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex items-start gap-3">
                   <div className="w-8 h-8 border border-border/28 rounded-sm flex items-center justify-center bg-gold-pale flex-shrink-0 mt-0.5">
@@ -51,7 +50,7 @@ const ContactPage = () => {
                   </div>
                   <div>
                     <div className={labelClass}>{label}</div>
-                    <div className="text-[11px] text-foreground/80 mt-1 leading-[1.6]">{value}</div>
+                    <div className="text-[11px] text-foreground/80 mt-1 leading-[1.6] break-all sm:break-normal">{value}</div>
                   </div>
                 </div>
               ))}
@@ -59,13 +58,13 @@ const ContactPage = () => {
           </div>
 
           {/* Form */}
-          <div className="bg-card p-10">
+          <div className="bg-card p-6 md:p-10">
             <p className="text-[9px] font-bold tracking-label uppercase text-primary mb-6">
               {t('page_contact.form_title')}
             </p>
 
             {sent ? (
-              <div className="flex flex-col items-center justify-center py-16 text-center">
+              <div className="flex flex-col items-center justify-center py-12 md:py-16 text-center">
                 <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-4">
                   <CheckCircle size={24} className="text-primary" />
                 </div>
@@ -73,7 +72,7 @@ const ContactPage = () => {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="flex flex-col gap-4">
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-[5px]">
                     <label className={labelClass}>{t('page_contact.form_name')}</label>
                     <input value={name} onChange={(e) => setName(e.target.value)} className={inputClass} required />
