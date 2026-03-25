@@ -7,7 +7,29 @@
     "resorts": "Resorts",
     "contact": "Contact",
     "book": "Book Now",
+    "login": "Login",
     "home": "Home"
+  },
+  "login": {
+    "hero_title": "Login Access",
+    "hero_subtitle": "Sign in to enter the restricted area of the Technical Plan.",
+    "title": "Sign in to your account",
+    "subtitle": "Use the credentials assigned to your profile (client, staff or admin).",
+    "email": "Email",
+    "password": "Password",
+    "button": "Sign in",
+    "error_generic": "Unable to sign in. Please check your credentials and try again.",
+    "back_home": "Back to homepage"
+  },
+  "dash": {
+    "subtitle": "Restricted internal dashboard area.",
+    "coming_soon": "Feature under development.",
+    "client_title": "Client Area",
+    "client_hint": "Clients manage bookings and their history here.",
+    "staff_title": "Staff Area",
+    "staff_hint": "Staff manage availability and bookings here.",
+    "admin_title": "Admin Area",
+    "admin_hint": "Admins manage users, services and reports here."
   },
   "hero": {
     "badge": "Angola · Luanda · Premium Experiences",
