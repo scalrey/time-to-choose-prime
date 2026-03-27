@@ -79,6 +79,12 @@ const Navbar = () => {
             </span>
           </div>
           <button
+            onClick={() => navigate('/login')}
+            className="px-5 py-2 bg-transparent border border-border/28 text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm text-foreground/90 hover:text-primary transition-colors"
+          >
+            {t('nav.login')}
+          </button>
+          <button
             onClick={() => navigate('/booking')}
             className="px-5 py-2 bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm"
           >
@@ -129,6 +135,12 @@ const Navbar = () => {
                 EN
               </span>
             </div>
+            <button
+              onClick={() => handleNav('/login')}
+              className="px-5 py-2 bg-transparent border border-border/28 text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm text-foreground/90 hover:text-primary transition-colors"
+            >
+              {t('nav.login')}
+            </button>
             <button
               onClick={() => handleNav('/booking')}
               className="px-5 py-2 bg-primary text-primary-foreground border-none text-[9px] font-bold tracking-[2px] uppercase cursor-pointer rounded-sm"

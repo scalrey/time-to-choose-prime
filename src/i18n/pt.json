@@ -7,7 +7,29 @@
     "resorts": "Resorts",
     "contact": "Contacto",
     "book": "Reservar",
+    "login": "Login",
     "home": "Início"
+  },
+  "login": {
+    "hero_title": "Acesso por Login",
+    "hero_subtitle": "Autentique-se para entrar na área restrita do Plano Técnico.",
+    "title": "Entrar na sua conta",
+    "subtitle": "Use as credenciais atribuídas para o seu perfil (cliente, staff ou admin).",
+    "email": "Email",
+    "password": "Palavra-passe",
+    "button": "Entrar",
+    "error_generic": "Não foi possível iniciar sessão. Verifique as suas credenciais e tente novamente.",
+    "back_home": "Voltar para a página inicial"
+  },
+  "dash": {
+    "subtitle": "Área restrita do painel interno.",
+    "coming_soon": "Funcionalidade em desenvolvimento.",
+    "client_title": "Área do Cliente",
+    "client_hint": "Aqui o cliente vai gerir reservas e histórico.",
+    "staff_title": "Área do Staff",
+    "staff_hint": "Aqui o staff vai gerir disponibilidade e reservas.",
+    "admin_title": "Área do Administrador",
+    "admin_hint": "Aqui o admin vai gerir utilizadores, serviços e relatórios."
   },
   "hero": {
     "badge": "Angola · Luanda · Premium Experiences",
