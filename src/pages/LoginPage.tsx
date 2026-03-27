@@ -18,6 +18,12 @@ const LoginPage = () => {
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const devAdminEmail = (import.meta.env.VITE_DEV_ADMIN_EMAIL as string | undefined) ?? '';
+  const devAdminPassword = (import.meta.env.VITE_DEV_ADMIN_PASSWORD as string | undefined) ?? '';
+  const backendUrl =
+    ((import.meta.env.VITE_BACKEND_URL as string | undefined) ?? '').replace(/\/$/, '') ||
+    // If only VITE_API_URL is set (e.g. http://127.0.0.1:8000/api/v1), derive backend from it.
+    (((import.meta.env.VITE_API_URL as string | undefined) ?? '').replace(/\/api\/v1\/?$/, '') || '');
 
   const redirectByRole = (role: string | undefined) => {
     switch (role) {
@@ -47,8 +53,21 @@ const LoginPage = () => {
     setError(null);
 
     try {
+      // Dev shortcut (frontend-only). Useful when backend users are not seeded yet.
+      if (devAdminEmail && devAdminPassword && email === devAdminEmail && password === devAdminPassword) {
+        const nextUser = {
+          id: 'dev-admin',
+          name: 'Dev Admin',
+          email,
+          role: 'admin',
+        };
+        setUser(nextUser);
+        redirectByRole('admin');
+        return;
+      }
+
       // Sanctum (SPA) typically requires a CSRF cookie before POST requests.
-      await axios.get('/sanctum/csrf-cookie', { withCredentials: true });
+      await axios.get(`${backendUrl}/sanctum/csrf-cookie`, { withCredentials: true });
 
       await api.post('/auth/login', { email, password });
       const meRes = await api.get('/auth/me');

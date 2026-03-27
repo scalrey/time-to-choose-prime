@@ -16,6 +16,7 @@ import ClientDashboardPage from "./pages/ClientDashboardPage.tsx";
 import StaffDashboardPage from "./pages/StaffDashboardPage.tsx";
 import AdminDashboardPage from "./pages/AdminDashboardPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import ProtectedRoute from "@/components/ProtectedRoute";
 
 const queryClient = new QueryClient();
 
@@ -35,9 +36,30 @@ const App = () => (
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/booking" element={<BookingPage />} />
           <Route path="/login" element={<LoginPage />} />
-          <Route path="/client" element={<ClientDashboardPage />} />
-          <Route path="/staff" element={<StaffDashboardPage />} />
-          <Route path="/admin" element={<AdminDashboardPage />} />
+          <Route
+            path="/client"
+            element={
+              <ProtectedRoute allowedRoles={["client", "staff", "admin"]}>
+                <ClientDashboardPage />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/staff"
+            element={
+              <ProtectedRoute allowedRoles={["staff", "admin"]}>
+                <StaffDashboardPage />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute allowedRoles={["admin"]}>
+                <AdminDashboardPage />
+              </ProtectedRoute>
+            }
+          />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
