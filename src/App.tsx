@@ -28,6 +28,7 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/inicio" element={<Index />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/transfers" element={<TransfersPage />} />
           <Route path="/tourism" element={<TourismPage />} />

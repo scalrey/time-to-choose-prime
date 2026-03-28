@@ -2,9 +2,10 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useAppStore } from '@/stores/useAppStore';
-import { Menu, X } from 'lucide-react';
+import { Key, Menu, X } from 'lucide-react';
 
 const navItems = [
+  { key: 'inicio', path: '/inicio' },
   { key: 'services', path: '/services' },
   { key: 'transfers', path: '/transfers' },
   { key: 'tourism', path: '/tourism' },
@@ -49,9 +50,8 @@ const Navbar = () => {
             <button
               key={key}
               onClick={() => navigate(path)}
-              className={`text-[10pt] font-bold tracking-[2px] uppercase transition-colors bg-transparent border-none cursor-pointer p-0 ${
-                location.pathname === path ? 'text-primary' : 'text-foreground/80 hover:text-primary'
-              }`}
+              className={`text-[10pt] font-bold tracking-[2px] uppercase transition-colors bg-transparent border-none cursor-pointer p-0 ${location.pathname === path ? 'text-primary' : 'text-foreground/80 hover:text-primary'
+                }`}
             >
               {t(`nav.${key}`)}
             </button>
@@ -63,17 +63,15 @@ const Navbar = () => {
           <div className="flex border border-border/28 rounded-sm overflow-hidden">
             <span
               onClick={() => switchLang('pt')}
-              className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${
-                locale === 'pt' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
-              }`}
+              className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${locale === 'pt' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
+                }`}
             >
               PT
             </span>
             <span
               onClick={() => switchLang('en')}
-              className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${
-                locale === 'en' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
-              }`}
+              className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${locale === 'en' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
+                }`}
             >
               EN
             </span>
@@ -109,9 +107,8 @@ const Navbar = () => {
             <button
               key={key}
               onClick={() => handleNav(path)}
-              className={`text-left text-xs font-bold tracking-[2px] uppercase bg-transparent border-none cursor-pointer py-2 border-b border-border/10 ${
-                location.pathname === path ? 'text-primary' : 'text-foreground/80'
-              }`}
+              className={`text-left text-xs font-bold tracking-[2px] uppercase bg-transparent border-none cursor-pointer py-2 border-b border-border/10 ${location.pathname === path ? 'text-primary' : 'text-foreground/80'
+                }`}
             >
               {t(`nav.${key}`)}
             </button>
@@ -120,17 +117,15 @@ const Navbar = () => {
             <div className="flex border border-border/28 rounded-sm overflow-hidden">
               <span
                 onClick={() => switchLang('pt')}
-                className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${
-                  locale === 'pt' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
-                }`}
+                className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${locale === 'pt' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
+                  }`}
               >
                 PT
               </span>
               <span
                 onClick={() => switchLang('en')}
-                className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${
-                  locale === 'en' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
-                }`}
+                className={`px-2.5 py-[5px] text-[9px] font-bold tracking-[1.5px] cursor-pointer transition-colors ${locale === 'en' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'
+                  }`}
               >
                 EN
               </span>
