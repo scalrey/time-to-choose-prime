@@ -37,38 +37,60 @@ but the server responded with a MIME type of "text/plain"
 
 ## 🚀 O Que Você Precisa Fazer Agora
 
-### **Passo 1: Atualizar `.env` com seu domínio**
-```env
-VITE_API_URL=https://SEUDOMINIO.COM/api/v1  # ← MUDAR!
-VITE_BACKEND_URL=https://SEUDOMINIO.COM      # ← MUDAR!
+### ⚠️ DESCOBERTA IMPORTANTE!
+
+Analisando seus logs de deployment, vi que o **Hostinger apenas clonou o repositório, mas NÃO fez build do frontend!**
+
+```
+❌ Hostinger apenas: git clone
+❌ NÃO fez: npm install
+❌ NÃO fez: npm run build
+❌ Resultado: sem dist/, tenta servir /src/main.tsx direto
 ```
 
-### **Passo 2: Fazer build do projeto**
+**Por isso recebe "text/plain" - está tentando servir source code TypeScript!**
+
+---
+
+## ✅ Solução: Fazer Build via SSH (5 minutos)
+
+### **Opção 1: SSH (Mais Rápido)**
+
+1. **Abrir terminal** (PowerShell no Windows):
 ```bash
+ssh seu_usuario@timetochoose.messehuambo.com
+# Digitar senha
+```
+
+2. **Rodar os comandos:**
+```bash
+cd public_html
+npm install
 npm run build
+chmod 644 dist/.htaccess
 ```
 
-### **Passo 3: Fazer upload para Hostinger**
-Upload a pasta `dist/` inteira para `public_html/` (ou raiz) via FTP/SFTP:
-```
-public_html/
-└── dist/
-    ├── .htaccess       ← IMPORTANTE! Tem os MIME types
-    ├── index.html
-    ├── assets/
-    │   ├── index-*.js
-    │   └── index-*.css
-    └── ...
+3. **Sair:**
+```bash
+exit
 ```
 
-### **Passo 4: Hard refresh no browser**
-- Abrir DevTools (F12)
-- Network tab
-- Hard refresh: **Ctrl+Shift+R** (Windows) ou **Cmd+Shift+R** (Mac)
-- Procurar por `index-*.js` e verificar se `Content-Type` é `application/javascript`
+4. **No browser:**
+- Hard refresh: **Ctrl+Shift+R**
+- DevTools → Network → procurar `index-*.js`
+- Verificar `Content-Type: application/javascript` ✅
 
-✅ **Se aparecer `application/javascript`** → Problema resolvido! 🎉  
-❌ **Se ainda aparecer `text/plain`** → Ver "Se Ainda Não Funcionar" abaixo
+### **Opção 2: Sem SSH (Mais Lento)**
+
+Ir para: [ACAO-IMEDIATA.md](ACAO-IMEDIATA.md#opção-2-se-ssh-não-funciona-file-manager)
+
+---
+
+## 📖 Guias Disponíveis
+
+- **[SSH-SETUP-PT.md](SSH-SETUP-PT.md)** ← Passo a passo SSH
+- **[ACAO-IMEDIATA.md](ACAO-IMEDIATA.md)** ← 3 opções de solução
+- **[DIAGNOSTICO-MIME-ERROR.md](DIAGNOSTICO-MIME-ERROR.md)** ← Entender o problema
 
 ---
 
