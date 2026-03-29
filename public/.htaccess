@@ -1,3 +1,10 @@
+<IfModule mod_mime.c>
+  AddType application/javascript .js
+  AddType application/ecmascript .js
+  AddType application/wasm .wasm
+  AddEncoding gzip .js.gz .css.gz
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
